@@ -16,7 +16,7 @@ Wait for `stone.index` to appear in the `repository` release, then run:
 
 ```bash
 sudo moss repo add phoenix \
-  https://github.com/fernbacher/discord-phoenix-aerynos/releases/download/repository/stone.index \
+  https://github.com/fernbacher/phoenix-discord-aerynos/releases/download/repository/stone.index \
   -p 50 -c "Discord Phoenix"
 sudo moss pkg add discord-phoenix-bin
 ```
